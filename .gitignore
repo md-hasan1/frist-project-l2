@@ -1,3 +1,11 @@
 dist
 node_modules
 config.bat
+
+# secrets (never commit)
+.env
+.env.*
+!.env.example
+access.md
+ACCESS.md
+serviceAccount*.json
